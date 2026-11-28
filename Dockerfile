@@ -16,7 +16,7 @@ WORKDIR /app
 COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
 
-COPY app.py .
+COPY main.py .
 
 RUN useradd -m -u 10001 appuser && chown -R appuser:appuser /app
 USER appuser
@@ -26,7 +26,7 @@ EXPOSE 8090
 HEALTHCHECK --interval=30s --timeout=5s --start-period=30s --retries=3 \
     CMD curl -fsS "http://127.0.0.1:${PORT}/healthz" || exit 1
 
-CMD ["sh", "-c", "gunicorn app:app \
+CMD ["sh", "-c", "gunicorn main:app \
     --bind 0.0.0.0:${PORT} \
     --workers 4 \
     --threads 12 \
