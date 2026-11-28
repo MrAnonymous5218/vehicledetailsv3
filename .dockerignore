@@ -1,0 +1,15 @@
+.git
+.gitignore
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+venv
+.venv
+env
+API CODE/
+Procfile
+fly.toml
+README*
+.env
+.env.*
