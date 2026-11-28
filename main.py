@@ -145,7 +145,7 @@ def _clean(s: Any, upper: bool = True) -> str:
 
 
 # ==========================================================================
-# Stage 1 — riskcovry  (returns {"data", "raw", "debug"} or None)
+# Stage 1 — riskcovry
 # ==========================================================================
 
 def _rnd_email():  return f"user{random.randint(10000, 99999)}@gmail.com"
@@ -249,7 +249,7 @@ def lookup_riskcovry(reg_no: str) -> Optional[dict]:
 
 
 # ==========================================================================
-# Stage 1 — Acko  (returns {"data", "raw"} or None)
+# Stage 1 — Acko
 # ==========================================================================
 
 def _acko_headers():
@@ -503,4 +503,6 @@ def vahan_lookup(vehicle: str, chassis_last5: str,
         "javax.faces.source": "balanceFeesFine:validate_dtls",
         "javax.faces.partial.execute": "@all",
         "javax.faces.partial.render": "balanceFeesFine:auth_panel",
-        "balanceFeesFine:validate_dtls": "balanceFeesFine:validate_dtl
+        "balanceFeesFine:validate_dtls": "balanceFeesFine:validate_dtls",
+        "balanceFeesFine": "balanceFeesFine",
+        "balanceFeesFine:tf_r
